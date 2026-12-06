@@ -9,11 +9,10 @@ programs. Nothing big, mostly tools I wanted for myself.
 
 **Projects**
 
-| | |
-|---|---|
-| [nightage](https://github.com/ilvy23/local-ai-agent) | A local AI agent for the terminal: chat with memory, a coding agent, web research. Runs on Ollama. |
-| [Demilune](https://github.com/ilvy23/demilune) | An Android music player for USB DACs (bit-perfect output) with synced lyrics. |
-| [FOLK](https://github.com/ilvy23/noah-game) | A short folk-horror story you play in the terminal. |
+- [nightage](https://github.com/ilvy23/local-ai-agent): a local AI agent for the terminal (chat with memory, a coding agent,
+  web research). Runs on Ollama.
+- [Demilune](https://github.com/ilvy23/demilune): an Android music player for USB DACs (bit-perfect output) with synced lyrics.
+- [FOLK](https://github.com/ilvy23/noah-game): a short folk-horror story you play in the terminal.
 
 **Small contributions**
 
