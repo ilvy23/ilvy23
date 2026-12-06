@@ -1,27 +1,26 @@
-<h3 align="center">hi, i'm ilvy (=^･ω･^=)</h3>
-<p align="center"><i>i build things that run on my own machine and stay there.</i></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:243046&height=150&section=header&text=ilvy&fontColor=c9d1d9&fontSize=46&fontAlignY=38&animation=fadeIn" width="100%" alt="">
 
----
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2800&pause=1200&color=8B949E&center=true&vCenter=true&width=560&lines=tinkering+with+local+AI+on+my+own+hardware;NixOS%2C+terminals+and+too+many+dotfiles;currently+building+a+small+terminal+agent" alt="tinkering with local AI on my own hardware">
+</p>
 
-**What I'm into**
-
-- 🌙 **Local-first AI** - models on my own GPUs, no cloud, no accounts, nothing phones home
-- 🐧 **Linux / NixOS** - the whole system in a config file, terminal as home turf
-- 🎧 **Audio** - bit-perfect playback, because the DAC deserves the real bits
-- 🧩 Terminal games, ASCII/braille art, a 3D printer that is mostly assembling a jet engine
+Hi. I build things in my free time, mostly around running AI models locally, Linux (NixOS) and small terminal
+programs. Nothing big, mostly tools I wanted for myself.
 
 **Projects**
 
 | | |
 |---|---|
-| 🏮 **[nightage](https://github.com/ilvy23/local-ai-agent)** | A calm, fully local AI agent for the terminal: chat with long-term memory, a coding agent that plans, edits and verifies, web research with source trust. Runs on your own Ollama. |
-| 🎧 **[Demilune](https://github.com/ilvy23/demilune)** | An Android music player with bit-perfect USB audio output and word-by-word lyrics. |
-| 🕯️ **[FOLK](https://github.com/ilvy23/noah-game)** | A folk-horror story you play in your terminal: text, ASCII art, a boss fight, three endings. |
+| [nightage](https://github.com/ilvy23/local-ai-agent) | A local AI agent for the terminal: chat with memory, a coding agent, web research. Runs on Ollama. |
+| [Demilune](https://github.com/ilvy23/demilune) | An Android music player for USB DACs (bit-perfect output) with synced lyrics. |
+| [FOLK](https://github.com/ilvy23/noah-game) | A short folk-horror story you play in the terminal. |
 
-**Contributions**
+**Small contributions**
 
-- [anomalyco/opencode#68570](https://github.com/anomalyco/opencode/pull/68570) - `opencode run --standalone` no longer hangs forever when its server never becomes ready
+- [anomalyco/opencode#68569](https://github.com/anomalyco/opencode/issues/68569): found a hang in `opencode run --standalone` and
+  [proposed a fix](https://github.com/anomalyco/opencode/pull/68570).
 
----
-
-<p align="center"><sub>everything here runs offline unless it says otherwise · <code>btw i use nixos</code></sub></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ilvy23/ilvy23/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/ilvy23/ilvy23/output/snake.svg" alt="A snake eating my contribution graph">
+</picture>
